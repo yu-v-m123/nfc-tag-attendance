@@ -1,6 +1,6 @@
 <?php
 // 共有シークレット（Vercelの環境変数で設定）
-$secret = getenv('ATTENDANCE_SHARED_SECRET');
+$secret = getenv('NFC_ATTENDANCE_SECRET');
 // Teams Incoming Webhook URL（同じく環境変数）
 $teamsWebhook = getenv('TEAMS_INCOMING_WEBHOOK');
 
@@ -16,9 +16,9 @@ if (($data['secret'] ?? '') !== $secret) {
 }
 
 // 値を取得
-$user = $data['user'] ?? 'unknown';
-$type = $data['type'] ?? 'checkin';
-$ts   = $data['ts']   ?? date('c');
+// $user = $data['user'] ?? 'unknown';
+// $type = $data['type'] ?? 'checkin';
+// $ts   = $data['ts']   ?? date('c');
 
 // Teamsに送る文面
 // $message = sprintf(
